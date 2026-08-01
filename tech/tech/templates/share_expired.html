@@ -1,0 +1,20 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Temporary link expired — Sprylo</title>
+  <meta name="theme-color" content="#4F46E5" />
+  <link rel="stylesheet" href="{% static 'css/styles.css' %}" />
+</head>
+<body>
+  <main id="main" style="min-height:100vh; display:grid; place-items:center; text-align:center; padding:var(--s7);">
+    <div class="container">
+      <h1>That temporary link has expired.</h1>
+      <p>Please ask the site owner for a new share link.</p>
+      <a href="{% url 'electronics:index' %}" class="btn btn--indigo">Back to home</a>
+    </div>
+  </main>
+</body>
+</html>
